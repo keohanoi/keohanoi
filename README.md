@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/4f7ccf9f-a8ce-2bd8-2d15-a38b2e6caa7a/full/843,/0/default.jpg"
-        alt="Portrait of Pablo Picasso" />
+        src="https://www.artic.edu/iiif/2/7b7a6f39-1cd8-ea2f-9811-18b0e23edac0/full/843,/0/default.jpg"
+        alt="Self-Portrait" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Portrait of Pablo Picasso</h2>
+        <h2 class="artwork-name">Self-Portrait</h2>
         <h3 class="artist">
-          Juan Gris
+          Walter Shirlaw
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Juan Gris, representing the Cubism style in the oil on canvas genre.
+        A masterpiece by Walter Shirlaw, created in 1878 in the painting genre.
       </p>
     </div>
   </div>
