@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/8641479e-c93e-f1a8-9925-19be061706da/full/843,/0/default.jpg"
-        alt="Fishing Boats with Hucksters Bargaining for Fish" />
+        src="https://www.artic.edu/iiif/2/aa2b57e9-3773-03c1-0fb4-0135e7358dc6/full/843,/0/default.jpg"
+        alt="Picture of Dorian Gray" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Fishing Boats with Hucksters Bargaining for Fish</h2>
+        <h2 class="artwork-name">Picture of Dorian Gray</h2>
         <h3 class="artist">
-          Joseph Mallord William Turner
+          Ivan Albright
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Joseph Mallord William Turner, created in 1837, representing the 19th century style in the oil on canvas genre.
+        A masterpiece by Ivan Albright, created in 1943, representing the Surrealism style in the painting genre.
       </p>
     </div>
   </div>
