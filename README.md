@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/be9551d4-860f-37a0-1408-086617f1824e/full/843,/0/default.jpg"
-        alt="Inventions of the Monsters" />
+        src="https://www.artic.edu/iiif/2/8641479e-c93e-f1a8-9925-19be061706da/full/843,/0/default.jpg"
+        alt="Fishing Boats with Hucksters Bargaining for Fish" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Inventions of the Monsters</h2>
+        <h2 class="artwork-name">Fishing Boats with Hucksters Bargaining for Fish</h2>
         <h3 class="artist">
-          Salvador Dalí
+          Joseph Mallord William Turner
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Salvador Dalí, created in 1937, representing the Surrealism style in the painting genre.
+        A masterpiece by Joseph Mallord William Turner, created in 1837, representing the 19th century style in the oil on canvas genre.
       </p>
     </div>
   </div>
