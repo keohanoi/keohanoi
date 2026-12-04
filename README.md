@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/a49c5ada-f461-d7d1-0f1b-468ac577a872/full/843,/0/default.jpg"
-        alt="The Resurrection" />
+        src="https://www.artic.edu/iiif/2/64734461-887d-80b9-8489-e38cb05ac01d/full/843,/0/default.jpg"
+        alt="Mother and Child" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">The Resurrection</h2>
+        <h2 class="artwork-name">Mother and Child</h2>
         <h3 class="artist">
-          Cecco del Caravaggio
+          Pablo Picasso
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Cecco del Caravaggio, representing the 17th Century style in the oil on canvas genre.
+        A masterpiece by Pablo Picasso, created in 1921, representing the classicism style in the oil on canvas genre.
       </p>
     </div>
   </div>
