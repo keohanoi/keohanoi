@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/7bd4542d-3e84-e21a-d259-8d22e20bee0a/full/843,/0/default.jpg"
-        alt="Painting (Figures with Stars)" />
+        src="https://www.artic.edu/iiif/2/a49c5ada-f461-d7d1-0f1b-468ac577a872/full/843,/0/default.jpg"
+        alt="The Resurrection" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Painting (Figures with Stars)</h2>
+        <h2 class="artwork-name">The Resurrection</h2>
         <h3 class="artist">
-          Joan Miró
+          Cecco del Caravaggio
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Joan Miró, created in 1933 in the painting genre.
+        A masterpiece by Cecco del Caravaggio, representing the 17th Century style in the oil on canvas genre.
       </p>
     </div>
   </div>
