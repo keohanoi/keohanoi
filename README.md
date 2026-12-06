@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/237c25a2-6051-a8e7-1610-a01938d4deab/full/843,/0/default.jpg"
-        alt="The Watermill with the Great Red Roof" />
+        src="https://www.artic.edu/iiif/2/7a23ad22-2044-6d7d-6315-9b101dadc559/full/843,/0/default.jpg"
+        alt="Water Lily Pond" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">The Watermill with the Great Red Roof</h2>
+        <h2 class="artwork-name">Water Lily Pond</h2>
         <h3 class="artist">
-          Meindert Hobbema
+          Claude Monet
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Meindert Hobbema, representing the Realism style in the oil on canvas genre.
+        A masterpiece by Claude Monet, created in 1917, representing the Impressionism style in the painting genre.
       </p>
     </div>
   </div>
