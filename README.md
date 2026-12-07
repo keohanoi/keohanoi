@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/f8fd76e9-c396-5678-36ed-6a348c904d27/full/843,/0/default.jpg"
-        alt="Paris Street; Rainy Day" />
+        src="https://www.artic.edu/iiif/2/91c51644-871f-cda9-82bb-94f4973ae339/full/843,/0/default.jpg"
+        alt="Young Woman at an Open Half-Door" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Paris Street; Rainy Day</h2>
+        <h2 class="artwork-name">Young Woman at an Open Half-Door</h2>
         <h3 class="artist">
-          Gustave Caillebotte
+          Workshop of Rembrandt van Rijn
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Gustave Caillebotte, created in 1877, representing the Impressionism style in the oil on canvas genre.
+        A masterpiece by Workshop of Rembrandt van Rijn, created in 1645, representing the 17th Century style in the oil on canvas genre.
       </p>
     </div>
   </div>
