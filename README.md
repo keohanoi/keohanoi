@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/c8ee825f-bc8c-c76b-1f05-5d692d9a6b47/full/843,/0/default.jpg"
-        alt="The Crucifixion" />
+        src="https://www.artic.edu/iiif/2/66f95ea3-a11a-1cf4-6599-d0a49bb25744/full/843,/0/default.jpg"
+        alt="On the Bank of the Seine, Bennecourt" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">The Crucifixion</h2>
+        <h2 class="artwork-name">On the Bank of the Seine, Bennecourt</h2>
         <h3 class="artist">
-          Francisco de Zurbarán
+          Claude Monet
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Francisco de Zurbarán, created in 1627, representing the Renaissance style in the oil on canvas genre.
+        A masterpiece by Claude Monet, created in 1868, representing the Impressionism style in the painting genre.
       </p>
     </div>
   </div>
