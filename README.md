@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/c95d58bf-fe9e-e5bb-2c71-ab8bad984759/full/843,/0/default.jpg"
-        alt="Portrait of an Artist" />
+        src="https://www.artic.edu/iiif/2/7f1ea423-7538-3bc7-3d4a-0766522ab62f/full/843,/0/default.jpg"
+        alt="The Family Concert" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Portrait of an Artist</h2>
+        <h2 class="artwork-name">The Family Concert</h2>
         <h3 class="artist">
-          Follower of Frans Hals
+          Jan Steen
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Follower of Frans Hals, created in 1644, representing the 17th Century style in the oil on canvas genre.
+        A masterpiece by Jan Steen, created in 1666, representing the 17th Century style in the oil on canvas genre.
       </p>
     </div>
   </div>
