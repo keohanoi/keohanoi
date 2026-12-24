@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/7f1ea423-7538-3bc7-3d4a-0766522ab62f/full/843,/0/default.jpg"
-        alt="The Family Concert" />
+        src="https://www.artic.edu/iiif/2/cefba431-1241-6240-3a92-ffa787e5fa49/full/843,/0/default.jpg"
+        alt="White Crucifixion" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">The Family Concert</h2>
+        <h2 class="artwork-name">White Crucifixion</h2>
         <h3 class="artist">
-          Jan Steen
+          Marc Chagall
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Jan Steen, created in 1666, representing the 17th Century style in the oil on canvas genre.
+        A masterpiece by Marc Chagall, created in 1938, representing the Modernism style in the painting genre.
       </p>
     </div>
   </div>
