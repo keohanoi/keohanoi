@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/ace9f8d4-eac7-e5f7-50b2-6a77f7029c9b/full/843,/0/default.jpg"
-        alt="Sky above Clouds IV" />
+        src="https://www.artic.edu/iiif/2/3ee54063-9d78-ee86-0103-b477d988a93f/full/843,/0/default.jpg"
+        alt="Blue and Green Music" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Sky above Clouds IV</h2>
+        <h2 class="artwork-name">Blue and Green Music</h2>
         <h3 class="artist">
           Georgia O'Keeffe
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Georgia O'Keeffe, created in 1965, representing the Modernism style in the painting genre.
+        A masterpiece by Georgia O'Keeffe, created in 1919, representing the Modernism style in the oil on canvas genre.
       </p>
     </div>
   </div>
