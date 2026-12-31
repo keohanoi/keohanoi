@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/843,/0/default.jpg"
-        alt="A Peasant Woman Digging in Front of Her Cottage" />
+        src="https://www.artic.edu/iiif/2/64734461-887d-80b9-8489-e38cb05ac01d/full/843,/0/default.jpg"
+        alt="Mother and Child" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">A Peasant Woman Digging in Front of Her Cottage</h2>
+        <h2 class="artwork-name">Mother and Child</h2>
         <h3 class="artist">
-          Vincent van Gogh
+          Pablo Picasso
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Vincent van Gogh, representing the Realism style in the oil on canvas genre.
+        A masterpiece by Pablo Picasso, created in 1921, representing the classicism style in the oil on canvas genre.
       </p>
     </div>
   </div>
