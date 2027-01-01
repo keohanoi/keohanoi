@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/df0a03a4-be1c-3f8d-73b1-5941dca57bba/full/843,/0/default.jpg"
-        alt="Untitled (Painting)" />
+        src="https://www.artic.edu/iiif/2/4d1b3ad0-14db-0d21-ad9f-17abb8bdfbb5/full/843,/0/default.jpg"
+        alt="Bordighera" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Untitled (Painting)</h2>
+        <h2 class="artwork-name">Bordighera</h2>
         <h3 class="artist">
-          Mark Rothko
+          Claude Monet
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Mark Rothko, created in 1953 in the painting genre.
+        A masterpiece by Claude Monet, created in 1884, representing the Impressionism style in the painting genre.
       </p>
     </div>
   </div>
