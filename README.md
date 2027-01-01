@@ -3,18 +3,18 @@
   <div class="container">
     <div class="img-wrapper">
       <img
-        src="https://www.artic.edu/iiif/2/a34d9d72-c4ec-0750-389e-a01215c9aab0/full/843,/0/default.jpg"
-        alt="Pastoral Landscape with Ruins" />
+        src="https://www.artic.edu/iiif/2/df0a03a4-be1c-3f8d-73b1-5941dca57bba/full/843,/0/default.jpg"
+        alt="Untitled (Painting)" />
     </div>
     <div class="artwork-detail">
       <div class="artwork-origin"> 
-        <h2 class="artwork-name">Pastoral Landscape with Ruins</h2>
+        <h2 class="artwork-name">Untitled (Painting)</h2>
         <h3 class="artist">
-          Adriaen van de Velde
+          Mark Rothko
         </h3>
       </div>
       <p class="description">
-        A masterpiece by Adriaen van de Velde, created in 1664, representing the 17th Century style in the oil on canvas genre.
+        A masterpiece by Mark Rothko, created in 1953 in the painting genre.
       </p>
     </div>
   </div>
